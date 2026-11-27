@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <!-- meta = balise unique-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tab</title>
+
+    <meta name="description" content="Résumé du contenu de votre page">
+    <!-- Open Graph data -->
+    <meta property="og:site_name" content="Site Name">
+    <meta property="og:title" content="Title Here">
+    <meta property="og:description" content="Description Here">
+    <meta property="og:type" content="website">
+
+    <meta property="og:url" content="http://www.example.com/">
+    <!-- lien absolu vers l'image-->
+    <!-- pas en mettre du tout-->
+
+    <meta property="og:image" content="http://example.com/assets/images/image.jpg">
+    <meta property="og:image:width" content="1800">
+    <meta property="og:image:height" content="945">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kulim+Park:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:ital,opsz,wdth,wght,YTLC@0,6..12,75..125,200..1000,440..540;1,6..12,75..125,200..1000,440..540&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <div class="tab">
+        <ul class="tab__menu">
+            <li class="tab__el tab__el--active"><a href="#tab1">Tab 1</a></li>
+            <li class="tab__el"><a href="#tab2">Tab 2</a></li>
+            <li class="tab__el"><a href="#tab3">Tab 3</a></li>
+        </ul>
+
+        <div id="tab1" class="tab__content tab__content--active">
+            <h2>Un super titre</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Ex aliquam officiis sapiente, eius consequatur tempora architecto temporibus, 
+                saepe eligendi qui at quod placeat ducimus officia esse vero! Velit, quia debitis.
+            </p>
+
+        </div>
+
+        <div id="tab2" class="tab__content">
+            <h2>Un good journey</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Ex aliquam officiis sapiente, eius consequatur tempora architecto temporibus, 
+                saepe eligendi qui at quod placeat ducimus officia esse vero! Velit, quia debitis.
+            </p>
+
+        </div>
+
+        <div id="tab3" class="tab__content">
+            <h2>Un bad title</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Ex aliquam officiis sapiente, eius consequatur tempora architecto temporibus, 
+                saepe eligendi qui at quod placeat ducimus officia esse vero! Velit, quia debitis.
+            </p>
+
+        </div>
+
+        
+    </div>
+
+</body>
+</html>

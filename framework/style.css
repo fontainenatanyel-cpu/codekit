@@ -1,0 +1,14 @@
+/*
+toujours commencer par le body er le style de la typo
+*/
+
+body{
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    line-height: 1.5; /* ecart entre chaque ligne */
+    color: black;
+    
+    margin: 0;
+
+}
+

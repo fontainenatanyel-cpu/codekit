@@ -1,0 +1,33 @@
+/*
+toujours commencer par le body er le style de la typo
+*/
+
+body{
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    line-height: 1.5; /* ecart entre chaque ligne */
+    color: #2a2a2a;
+    margin: 0;
+
+}
+
+.tab__menu{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.tab__el--active a{
+    background-color: firebrick;
+    color: #fff;
+}
+
+.tab__content{
+    display: none;
+}
+
+.tab__content--active{
+    display: block;
+}

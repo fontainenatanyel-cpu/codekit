@@ -1,0 +1,99 @@
+/*
+toujours commencer par le body er le style de la typo
+*/
+ 
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 1.5; /* ecart entre chaque ligne */
+    color: #2a2a2a;
+    background-color: antiquewhite;
+    margin: 0;
+ 
+}
+ 
+.menu{
+    width: 80%;
+    margin: 40px auto;
+    position: relative;
+}
+ 
+ 
+.menu__liste{
+ 
+    list-style: none;
+    margin: 0;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0px 10px 15px -3px rgba(252,157,33,0.1);
+ 
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+}
+ 
+.menu__el > a{
+    text-decoration: none;
+    color: #2a2a2a;
+    display: inline-block;
+    padding: 10px;
+}
+ 
+.menu__el--relative{
+    position: relative;
+   
+}
+.menu__dropdown{
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+ 
+    position: absolute;
+    left: -10px;
+    top: 47px;
+ 
+    background-color: #fff;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0px 10px 15px -3px rgba(252,157,33,0.07);
+    border-radius: 0 0 6px 6px;
+   
+}
+ 
+.menu__el:hover > a{
+    color : blue;
+}
+.menu__el:hover .menu__dropdown{
+    display: block;
+}
+
+.menu__el:hover .menu__megaDropDown{
+    display: flex;
+}
+ 
+.menu__dropdownEl a{
+    display: block;
+    text-decoration: none;
+    color: #2a2a2a;
+}
+ 
+.menu__dropdownEl a:hover,
+.menu__dropdownEl a:focus{
+    color:mediumpurple;
+}
+ 
+.menu__megaDropDown{
+    background-color: #fff;
+    display: none;
+ 
+    position: absolute;
+    padding: 20px;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0px 10px 15px -3px rgba(252,157,33,0.07);
+ 
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+

@@ -1,0 +1,31 @@
+/*
+toujours commencer par le body er le style de la typo
+*/
+::root{
+    --scrollbar-width:0%;
+}
+body{
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    line-height: 1.5; /* ecart entre chaque ligne */
+    color: black;
+    margin: 0;
+}
+
+.page{
+    /* simuler le contenu */
+    height: 500vh;
+}
+
+.scrollbar{
+    position: fixed;
+    width: 100%;
+    height: 15px;
+    background-color: darkkhaki;
+}
+
+.scrollbar__progress{
+    height: 100%;
+    background-color: darkolivegreen;
+    width: var(--scrollbar-width);
+}
